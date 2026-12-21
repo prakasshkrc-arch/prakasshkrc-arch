@@ -8,11 +8,11 @@ I turn raw data into dashboards and insights that people can act on.
 ---
 
 ## 🛠️ What I Do
- 📊 **Excel dashboards:** KPI cards, pivot tables, interactive slicers
- 📈 **Power BI reports:** DAX calculations, data modeling
- 🗂️ **MIS reporting:** daily, weekly and monthly formats
- 🧹 **Data cleaning:** structuring large datasets
- 🔍 **Analysis:** sales, profit, financial and HR data
+- 📊 **Excel dashboards:** KPI cards, pivot tables, interactive slicers
+- 📈 **Power BI reports:** DAX calculations, data modeling
+- 🗂️ **MIS reporting:** daily, weekly and monthly formats
+- 🧹 **Data cleaning:** structuring large datasets
+- 🔍 **Analysis:** sales, profit, financial and HR data
 
 **Tools:** Advanced Excel | Power BI | SQL (MySQL) | Python (basics)
 
