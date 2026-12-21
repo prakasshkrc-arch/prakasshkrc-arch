@@ -1,16 +1,43 @@
-## Hi there 👋
+# 👋 Hi, I'm Prakash Choudhary
 
-<!--
-**prakasshkrc-arch/prakasshkrc-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Analyst | Power BI • Advanced Excel • SQL • MIS Reporting
 
-Here are some ideas to get you started:
+I turn raw data into dashboards and insights that people can act on.
+13+ years in IT and banking, including 5 years of MIS reporting for senior leadership at HSBC. Now focused on data analytics, helping startups and SMBs make data-driven decisions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ What I Do
+- 📊 **Excel dashboards:** KPI cards, pivot tables, interactive slicers
+- 📈 **Power BI reports:** DAX calculations, data modeling
+- 🗂️ **MIS reporting:** daily, weekly and monthly formats
+- 🧹 **Data cleaning:** structuring large datasets
+- 🔍 **Analysis:** sales, profit, financial and HR data
+
+**Tools:** Advanced Excel | Power BI | SQL (MySQL) | Python (basics)
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Tool | What it shows |
+|---|---|---|
+| [Superstore Sales & Profit Dashboard](https://github.com/YOUR-USERNAME/superstore-dashboard-excel) | Excel | 9,994 rows of US retail data (2014–2017), interactive profit and sales analysis |
+| [HR Attrition Dashboard](https://github.com/YOUR-USERNAME/hr-attrition-dashboard-powerbi) | Power BI | 1,470 employees, 16.12% attrition; 30.53% with overtime vs 10.44% without |
+| [Sales Performance Dashboard: West Region](https://github.com/YOUR-USERNAME/sales-performance-west-powerbi) | Power BI | Regional sales performance and trends |
+
+*More projects coming soon.*
+
+---
+
+## 💡 My Edge
+Five years of preparing reports for senior leadership taught me to present data so it drives action, not confusion.
+
+---
+
+## 📬 Let's Connect
+- 💼 [LinkedIn](https://www.linkedin.com/in/dataanalystprakash)
+- 📧 prakassh.krc@gmail.com
+- 🔵 [Upwork](PASTE-YOUR-UPWORK-LINK)
+
+*Open to junior and associate data analyst roles and freelance data projects.*
