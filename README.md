@@ -22,9 +22,9 @@ I turn raw data into dashboards and insights that people can act on.
 
 | Project | Tool | What it shows |
 |---|---|---|
-| [Superstore Sales & Profit Dashboard](https://github.com/YOUR-USERNAME/Superstore-Sales-Profit-Dashboard) | Excel | 9,994 rows of US retail data (2014–2017), interactive profit and sales analysis |
-| [HR Attrition Dashboard](https://github.com/YOUR-USERNAME/hr-attrition-dashboard-powerbi) | Power BI | 1,470 employees, 16.12% attrition; 30.53% with overtime vs 10.44% without |
-| [Sales Performance Dashboard: West Region](https://github.com/YOUR-USERNAME/sales-performance-west-powerbi) | Power BI | Regional sales performance and trends |
+| [Superstore Sales & Profit Dashboard](https://github.com/prakasshkrc-arch/Superstore-Sales-Profit-Dashboard) | Excel | 9,994 rows of US retail data (2014–2017), interactive profit and sales analysis |
+| [HR Attrition Dashboard](https://github.com/prakasshkrc-arch/hr-attrition-dashboard-powerbi) | Power BI | 1,470 employees, 16.12% attrition; 30.53% with overtime vs 10.44% without |
+| [Sales Performance Dashboard: West Region](https://github.com/prakasshkrc-arch/sales-performance-west-powerbi) | Power BI | Regional sales performance and trends |
 
 *More projects coming soon.*
 
